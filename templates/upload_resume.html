@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Resume - InterviewIQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>InterviewIQ</h1>
+
+        <div class="nav-links">
+            <a href="/dashboard" class="nav-btn">Dashboard</a>
+            <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <div class="card">
+
+            <h2>Upload Your Resume</h2>
+
+            <p>
+                Upload your resume to let our AI analyze your profile and
+                generate personalized interview questions based on your skills,
+                experience, and target role.
+            </p>
+
+            <div class="question-box">
+
+                <h3>Why upload your resume?</h3>
+
+                <ul>
+                    <li>✔ Personalized interview questions</li>
+                    <li>✔ Skill-based technical rounds</li>
+                    <li>✔ Resume-specific evaluation</li>
+                    <li>✔ Better performance insights</li>
+                </ul>
+
+            </div>
+
+            <form action="/upload_resume" method="POST" enctype="multipart/form-data">
+
+                <label><strong>Select Resume (PDF only)</strong></label>
+
+                <input 
+                    type="file" 
+                    name="resume" 
+                    accept=".pdf"
+                    required
+                >
+
+                <button type="submit">Upload Resume</button>
+
+            </form>
+
+            <br>
+
+            <a href="/">
+                <button>Back Home</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

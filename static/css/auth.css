@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.auth-container{
+    width:90%;
+    max-width:1200px;
+    min-height:650px;
+    display:flex;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(14px);
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+}
+
+.auth-left{
+    width:50%;
+    padding:70px;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.auth-left h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.auth-left p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.auth-left ul li{
+    margin-bottom:15px;
+    list-style:none;
+    font-size:17px;
+}
+
+.auth-right{
+    width:50%;
+    background:white;
+    padding:60px;
+    display:flex;
+    align-items:center;
+}
+
+form{
+    width:100%;
+}
+
+h2{
+    margin-bottom:15px;
+    font-size:36px;
+}
+
+input{
+    width:100%;
+    padding:16px;
+    margin-top:15px;
+    border:none;
+    border-radius:12px;
+    background:#f1f5f9;
+    font-size:16px;
+}
+
+.password-box{
+    position:relative;
+}
+
+.password-box span{
+    position:absolute;
+    right:20px;
+    top:28px;
+    cursor:pointer;
+}
+
+.extra-options{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+    font-size:14px;
+}
+
+.extra-options a{
+    text-decoration:none;
+    color:#2563eb;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,#06b6d4,#3b82f6);
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.google-btn{
+    background:#ffffff;
+    color:#111827;
+    border:1px solid #d1d5db;
+    margin-top:15px;
+}
+
+.divider{
+    text-align:center;
+    margin:20px 0;
+    color:#64748b;
+}
+
+.bottom-text{
+    text-align:center;
+    margin-top:20px;
+}
+
+.bottom-text a{
+    color:#2563eb;
+    text-decoration:none;
+}
+
+.single-box{
+    max-width:500px;
+    min-height:auto;
+    padding:40px;
+    background:white;
+}
+
+.remember-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.remember-box input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+.remember-box label {
+    margin: 0;
+    cursor: pointer;
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview Results - InterviewIQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>InterviewIQ</h1>
+
+        <div class="nav-links">
+            <a href="/dashboard" class="nav-btn">Dashboard</a>
+            <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Main Results Card -->
+        <div class="card">
+
+            <h2>Interview Feedback Report</h2>
+
+            <p>
+                Review your complete interview performance analysis including
+                technical score, communication quality, and confidence level.
+            </p>
+
+            <!-- Summary -->
+            <div class="performance-box">
+                <h3>Interview Summary</h3>
+                <p><strong>Total Questions Attempted:</strong> {{ feedback_list|length }}</p>
+            </div>
+
+            <!-- Individual Results -->
+            {% for feedback in feedback_list %}
+
+                <div class="result-box">
+
+                    <h3>Question {{ loop.index }}</h3>
+
+                    <p><strong>Question:</strong></p>
+                    <p>{{ feedback.question }}</p>
+
+                    <p><strong>Your Answer:</strong></p>
+                    <p>{{ feedback.answer }}</p>
+
+                    <div class="stats">
+
+                        <div class="stat-box">
+                            <h3>Technical Score</h3>
+                            <p>{{ feedback.score }}/100</p>
+                        </div>
+
+                        <div class="stat-box">
+                            <h3>Confidence</h3>
+                            <p>{{ feedback.confidence }}</p>
+                        </div>
+
+                    </div>
+
+                    <p>
+                        <strong>Communication Quality:</strong>
+                        {{ feedback.communication }}
+                    </p>
+
+                    {% if feedback.score >= 80 %}
+                        <div class="performance-box excellent-box">
+                            <p><strong>Performance:</strong> Excellent ⭐</p>
+                        </div>
+
+                    {% elif feedback.score >= 60 %}
+                        <div class="performance-box good-box">
+                            <p><strong>Performance:</strong> Good 👍</p>
+                        </div>
+
+                    {% else %}
+                        <div class="performance-box improve-box">
+                            <p><strong>Performance:</strong> Needs Improvement ⚡</p>
+                        </div>
+                    {% endif %}
+
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+        <!-- Progress Graph -->
+        <div class="card">
+
+            <h2>Your Progress Chart</h2>
+
+            <p>
+                Track your interview performance progress over time.
+            </p>
+
+            <img
+                src="{{ url_for('static', filename='progress.png') }}"
+                class="progress-img"
+            >
+
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="card" style="text-align:center;">
+
+            <h3>Next Steps</h3>
+
+            <p>
+                View your dashboard, download your detailed report,
+                or start another interview session.
+            </p>
+
+            <div class="nav-links" style="justify-content:center; gap:20px;">
+
+                <a href="/dashboard" class="nav-btn">View Dashboard</a>
+
+                <a href="{{ url_for('static', filename='interview_report.pdf') }}" class="nav-btn" download>
+                    Download PDF Report
+                </a>
+
+                <a href="/" class="logout-btn">Go Home</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

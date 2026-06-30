@@ -1,0 +1,29 @@
+role,question,answer
+Software Engineer,What is Object-Oriented Programming?,Object-Oriented Programming is a programming paradigm based on classes and objects.
+Software Engineer,Explain inheritance in Python.,Inheritance allows one class to acquire properties and methods of another.
+Software Engineer,What is polymorphism?,Polymorphism allows one interface to have multiple implementations.
+Software Engineer,What is encapsulation?,Encapsulation wraps data and methods together.
+Software Engineer,What is abstraction?,Abstraction hides internal implementation and shows only essential features.
+Software Engineer,What is the difference between list and tuple?,Lists are mutable while tuples are immutable.
+Software Engineer,What is exception handling?,Exception handling helps handle runtime errors.
+Software Engineer,Explain REST API.,REST API is a way for applications to communicate using HTTP.
+Software Engineer,What is DBMS?,DBMS is software used to manage databases.
+Software Engineer,What is normalization?,Normalization reduces redundancy in databases.
+
+Data Analyst,What is data cleaning?,Data cleaning is the process of removing errors from data.
+Data Analyst,What is SQL?,SQL is used to manage relational databases.
+Data Analyst,What is data visualization?,Data visualization presents data graphically.
+Data Analyst,What is correlation?,Correlation measures relationship between variables.
+Data Analyst,What is regression?,Regression predicts dependent variables using independent variables.
+Data Analyst,What is EDA?,Exploratory Data Analysis helps understand data patterns.
+Data Analyst,What is missing data?,Missing data refers to unavailable values in datasets.
+
+Product Manager,What is product lifecycle?,Product lifecycle includes development launch growth maturity and decline.
+Product Manager,What is MVP?,MVP means Minimum Viable Product.
+Product Manager,What is user story?,User story describes a feature from user perspective.
+Product Manager,How do you prioritize features?,Features are prioritized based on impact and urgency.
+
+MBA,What is SWOT analysis?,SWOT stands for strengths weaknesses opportunities and threats.
+MBA,What is marketing strategy?,Marketing strategy is a plan to promote products.
+MBA,What is financial management?,Financial management controls financial resources.
+MBA,What is supply chain management?,Supply chain management handles movement of goods.

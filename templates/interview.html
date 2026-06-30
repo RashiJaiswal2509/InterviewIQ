@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview Round - InterviewIQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>InterviewIQ</h1>
+
+        <div class="nav-links">
+            <a href="/dashboard" class="nav-btn">Dashboard</a>
+            <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <div class="card">
+
+            <h2>Mock Interview Session</h2>
+
+            <p class="subtitle">
+                Answer each question carefully. You can either type your answer
+                or use speech input. Upload a face image (optional) for confidence analysis.
+            </p>
+
+            <!-- Instructions Box -->
+            <div class="question-box">
+
+                <h3>Interview Guidelines</h3>
+
+                <ul>
+                    <li>✔ Answer all questions honestly</li>
+                    <li>✔ Use speech input only if needed</li>
+                    <li>✔ Keep answers clear and concise</li>
+                    <li>✔ Confidence analysis improves feedback quality</li>
+                </ul>
+
+            </div>
+
+            <form action="/submit_answer" method="POST" enctype="multipart/form-data">
+
+                <input type="hidden" name="role" value="{{ role }}">
+                <input type="hidden" name="company" value="{{ company }}">
+
+                <!-- Face Upload -->
+                <div class="upload-box">
+                    <label><strong>Upload Face Image (Optional)</strong></label>
+                    <input type="file" name="face_image">
+                </div>
+
+                <br>
+
+                {% for q in questions %}
+
+                    <div class="question-box">
+
+                        <h3>Question {{ loop.index }}</h3>
+
+                        <p class="question-text">
+                            <strong>{{ q.question }}</strong>
+                        </p>
+
+                        <input 
+                            type="hidden" 
+                            name="question{{ loop.index }}" 
+                            value="{{ q.question }}"
+                        >
+
+                        <input 
+                            type="hidden" 
+                            name="correct_answer{{ loop.index }}" 
+                            value="{{ q.answer }}"
+                        >
+
+                        <!-- Answer Box -->
+                        <label><strong>Your Answer:</strong></label>
+
+                        <textarea
+                            name="user_answer{{ loop.index }}"
+                            rows="6"
+                            placeholder="Write your answer here..."
+                        ></textarea>
+
+                        <!-- Speech Option -->
+                        <div class="checkbox-row">
+                            <input 
+                                type="checkbox"
+                                id="speech{{ loop.index }}"
+                                name="use_speech{{ loop.index }}"
+                                value="yes"
+                            >
+                            <label for="speech{{ loop.index }}">
+                                Use Speech Input Instead
+                            </label>
+                        </div>
+
+                    </div>
+
+                {% endfor %}
+
+                <!-- Submit -->
+                <div class="submit-box">
+                    <button type="submit">Submit Interview</button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

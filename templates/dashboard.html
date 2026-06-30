@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - InterviewIQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>InterviewIQ</h1>
+
+        <div class="nav-links">
+            <a href="/dashboard" class="nav-btn">Dashboard</a>
+            <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Dashboard Overview -->
+        <div class="card">
+
+            <h2>Interview Performance Dashboard</h2>
+
+            <p>
+                Monitor your interview journey, track improvements,
+                and analyze your strengths with AI-powered insights.
+            </p>
+
+            <!-- Stats Section -->
+            <div class="stats">
+
+                <div class="stat-box">
+                    <h3>Total Questions</h3>
+                    <p>{{ total_sessions }}</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Average Score</h3>
+                    <p>{{ avg_score }}/100</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Best Score</h3>
+                    <p>{{ best_score }}/100</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Lowest Score</h3>
+                    <p>{{ lowest_score }}/100</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Performance Section -->
+        <div class="card">
+
+            <h2>Overall Performance</h2>
+
+            {% if avg_score >= 80 %}
+                <div class="performance-box excellent-box">
+                    <h3>Excellent ⭐</h3>
+                    <p>
+                        You are performing very well.
+                        Keep practicing to maintain consistency.
+                    </p>
+                </div>
+
+            {% elif avg_score >= 60 %}
+                <div class="performance-box good-box">
+                    <h3>Good 👍</h3>
+                    <p>
+                        Strong performance. Focus on improving weak areas.
+                    </p>
+                </div>
+
+            {% else %}
+                <div class="performance-box improve-box">
+                    <h3>Needs Improvement ⚡</h3>
+                    <p>
+                        Keep practicing and reviewing your answers carefully.
+                    </p>
+                </div>
+            {% endif %}
+
+        </div>
+
+        <!-- Progress Graph -->
+        <div class="card">
+
+            <h2>Progress Analytics</h2>
+
+            <p>
+                Visualize your performance growth across interview sessions.
+            </p>
+
+            <img 
+                src="{{ url_for('static', filename='progress.png') }}"
+                class="progress-img"
+            >
+
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="card" style="text-align:center;">
+
+            <h2>Quick Actions</h2>
+
+            <div class="nav-links" style="justify-content:center; gap:20px;">
+
+                <a href="/" class="nav-btn">Back Home</a>
+
+                <a href="/upload_resume" class="nav-btn">
+                    Start New Interview
+                </a>
+
+                <a href="/logout" class="logout-btn">
+                    Logout
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - InterviewIQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <!-- Left Side -->
+    <div class="auth-left">
+        <h1>InterviewIQ</h1>
+        <p>
+            AI-powered mock interviews, resume analysis, speech evaluation,
+            and confidence tracking — all in one platform.
+        </p>
+
+        <ul>
+            <li>✔ Resume-based questions</li>
+            <li>✔ Speech + text answers</li>
+            <li>✔ Emotion analysis</li>
+            <li>✔ Performance dashboard</li>
+            <li>✔ PDF report generation</li>
+        </ul>
+    </div>
+
+    <!-- Right Side -->
+    <div class="auth-right">
+
+        <form action="/login" method="POST">
+
+            <h2>Welcome Back</h2>
+            <p>Login to continue your interview journey.</p>
+
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <div class="password-box">
+                <input type="password" name="password" id="password" placeholder="Enter Password" required>
+                <span onclick="togglePassword()">👁</span>
+            </div>
+
+            <div class="extra-options">
+    <div class="remember-box">
+        <input type="checkbox" id="remember">
+        <label for="remember">Remember me</label>
+    </div>
+
+    <a href="/forgot-password">Forgot Password?</a>
+</div>
+
+            <button type="submit">Login</button>
+
+            <div class="divider">OR</div>
+
+            <a href="/google_login">
+    <button class="google-btn" type="button">
+        Continue with Google
+    </button>
+</a>
+
+            <p class="bottom-text">
+                Don’t have an account?
+                <a href="/signup">Create Account</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+function togglePassword() {
+    var x = document.getElementById("password");
+    if (x.type === "password") {
+        x.type = "text";
+    } else {
+        x.type = "password";
+    }
+}
+</script>
+
+</body>
+</html>

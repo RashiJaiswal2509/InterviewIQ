@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Role - InterviewIQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>InterviewIQ</h1>
+
+        <div class="nav-links">
+            <a href="/dashboard" class="nav-btn">Dashboard</a>
+            <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <div class="card">
+
+            <h2>Select Your Target Role & Company</h2>
+
+            <p>
+                Customize your mock interview by selecting your desired role 
+                and target company. Our AI will generate role-specific, behavioral, 
+                and company-focused interview questions.
+            </p>
+
+            <!-- Info Section -->
+            <div class="question-box">
+
+                <h3>What you’ll get:</h3>
+
+                <ul>
+                    <li>✔ Role-based technical questions</li>
+                    <li>✔ Behavioral interview rounds</li>
+                    <li>✔ Company-specific preparation</li>
+                    <li>✔ AI-powered answer evaluation</li>
+                    <li>✔ Confidence & performance analysis</li>
+                </ul>
+
+            </div>
+
+            <!-- Form -->
+            <form action="/start_interview" method="POST">
+
+                <label><strong>Choose Role:</strong></label>
+                <select name="role" required>
+                    <option value="">-- Select Role --</option>
+                    <option>Software Engineer</option>
+                    <option>Data Analyst</option>
+                    <option>Product Manager</option>
+                    <option>MBA</option>
+                </select>
+
+                <label><strong>Choose Company:</strong></label>
+                <select name="company" required>
+                    <option value="">-- Select Company --</option>
+                    <option>Google</option>
+                    <option>Amazon</option>
+                    <option>Microsoft</option>
+                    <option>Meta</option>
+                    <option>Netflix</option>
+                </select>
+
+                <button type="submit">Start Interview</button>
+
+            </form>
+
+            <br>
+
+            <a href="/upload_resume">
+                <button>Back</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

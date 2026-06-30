@@ -1,0 +1,24 @@
+company,role,question,answer
+Google,Software Engineer,What is system design?,System design involves designing scalable systems.
+Google,Software Engineer,Explain Big O notation.,Big O measures algorithm efficiency.
+Google,Data Analyst,How would you analyze user engagement?,Track active users retention and time spent.
+Google,Product Manager,How would you improve Google Maps?,Use user feedback and improve navigation.
+
+Amazon,Software Engineer,What are Amazon leadership principles?,Amazon values customer obsession ownership and innovation.
+Amazon,Software Engineer,What is scalability?,Scalability means handling more load efficiently.
+Amazon,Data Analyst,How do you measure product success?,Use KPIs like retention and growth.
+Amazon,Product Manager,How would you launch a product?,Research build MVP test and scale.
+
+Microsoft,Software Engineer,What is multithreading?,Multithreading allows concurrent task execution.
+Microsoft,Software Engineer,What is cloud computing?,Cloud computing provides online computing resources.
+Microsoft,Data Analyst,What is Power BI?,Power BI is a data visualization tool.
+Microsoft,Product Manager,How do you prioritize backlog?,By urgency impact and business value.
+
+Meta,Software Engineer,What is caching?,Caching stores frequently used data for faster access.
+Meta,Software Engineer,What is distributed systems?,Distributed systems are connected computers working together.
+Meta,Data Analyst,How do you analyze social media engagement?,Use likes comments reach and retention.
+Meta,Product Manager,How would you improve Instagram?,Add better recommendations and features.
+
+Netflix,Software Engineer,What is microservices architecture?,Microservices divide applications into smaller services.
+Netflix,Software Engineer,How does recommendation system work?,It uses user behavior and machine learning.
+Netflix,Product Manager,How would you improve retention?,Improve recommendations and content quality.

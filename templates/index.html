@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>InterviewIQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>InterviewIQ</h1>
+
+        <div class="nav-links">
+            <a href="/dashboard" class="nav-btn">Dashboard</a>
+            <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Hero Section -->
+        <div class="card">
+
+            <h2>Prepare Smarter. Perform Better.</h2>
+
+            <p>
+                Welcome to <strong>InterviewIQ</strong> — your AI-powered interview
+                preparation platform designed to help you practice, improve,
+                and succeed in technical and behavioral interviews.
+            </p>
+
+            <p>
+                Get personalized mock interviews based on your resume, role,
+                and target company with real-time AI evaluation and confidence analysis.
+            </p>
+
+            <div class="stats">
+
+                <div class="stat-box">
+                    <h3>100+</h3>
+                    <p>Interview Questions</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>AI-Based</h3>
+                    <p>Smart Evaluation</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Features Section -->
+        <div class="card">
+
+            <h2>Platform Features</h2>
+
+            <ul>
+                <li>✔ Technical Question Practice</li>
+                <li>✔ Behavioral Interview Simulation</li>
+                <li>✔ Company-Specific Question Sets</li>
+                <li>✔ Resume-Based Question Generation</li>
+                <li>✔ Speech-to-Text Answer Support</li>
+                <li>✔ Confidence & Emotion Detection</li>
+                <li>✔ Performance Dashboard & Analytics</li>
+                <li>✔ Downloadable PDF Reports</li>
+            </ul>
+
+        </div>
+
+        <!-- CTA Section -->
+        <div class="card" style="text-align:center;">
+
+            <h2>Start Your Interview Journey</h2>
+
+            <p>
+                Upload your resume, choose your role, and begin your AI-powered mock interview.
+            </p>
+
+            <a href="/upload_resume">
+                <button>Start Mock Interview</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

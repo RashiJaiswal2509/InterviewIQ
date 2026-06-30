@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up - InterviewIQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-left">
+        <h1>Start Your Interview Prep</h1>
+        <p>
+            Join InterviewIQ and improve your interview skills with
+            personalized AI feedback.
+        </p>
+    </div>
+
+    <div class="auth-right">
+
+        <form action="/signup" method="POST">
+
+            <h2>Create Account</h2>
+
+            <input type="text" name="username" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <div class="password-box">
+                <input type="password" name="password" id="signupPassword" placeholder="Create Password" required>
+                <span onclick="toggleSignupPassword()">👁</span>
+            </div>
+
+            <div class="password-box">
+                <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+            </div>
+
+            <button type="submit">Create Account</button>
+
+            <p class="bottom-text">
+                Already have an account?
+                <a href="/login">Login</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+function toggleSignupPassword() {
+    var x = document.getElementById("signupPassword");
+    if (x.type === "password") {
+        x.type = "text";
+    } else {
+        x.type = "password";
+    }
+}
+</script>
+
+</body>
+</html>
