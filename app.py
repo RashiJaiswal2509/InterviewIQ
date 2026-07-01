@@ -33,7 +33,7 @@ from database.db import (
 from database.progress_tracker import plot_progress
 
 app = Flask(__name__)
-app.secret_key = "interviewiq_secret"
+app.secret_key = os.getenv("SECRET_KEY")
 
 # ======================
 # MAIL CONFIGURATION
