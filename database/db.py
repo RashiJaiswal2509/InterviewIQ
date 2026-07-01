@@ -170,3 +170,4 @@ def get_dashboard_data(username):
     conn.close()
 
     return data
+    return data
